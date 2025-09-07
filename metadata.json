@@ -1,0 +1,5 @@
+{
+  "name": "Document Recreator & Translator",
+  "description": "An application that takes an image of a document, reconstructs its content using AI, and provides translation and printing capabilities.",
+  "requestFramePermissions": []
+}
